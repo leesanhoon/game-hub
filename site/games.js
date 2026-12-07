@@ -1,0 +1,59 @@
+// Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
+window.GAMES = [
+  {
+    id: 'chemtraicay', name: 'Chém Trái Cây', url: 'https://chemtraicay.tanninh.id.vn',
+    repo: 'air-slice', date: '2026-12-07', genre: ['Hành động', 'Camera'],
+    camera: true, view: '2D',
+    desc: 'Bật camera, giơ ngón trỏ và vung tay để chém trái cây, né bom. Không có camera thì chém bằng chuột hoặc ngón tay.',
+    controls: 'Vung ngón trỏ trước camera · hoặc kéo chuột / vuốt màn hình'
+  },
+  {
+    id: 'seal-strike', name: 'Seal Strike — Kết Ấn Diệt Quỷ', url: 'https://seal-strike.tanninh.id.vn',
+    repo: 'seal-strike', date: '2026-12-07', genre: ['Hành động', 'Camera', '3D'],
+    camera: true, view: '3D',
+    desc: 'Quái 3D bước ra từ cổng tím ngay trên hình camera của bạn. Kết ấn tay thật (kiểu ninja) để tung thuật tiêu diệt chúng.',
+    controls: 'Kết ấn tay trước camera · hoặc bấm “Chơi bằng bàn phím”'
+  },
+  {
+    id: 'trustissues', name: 'Trust Issues', url: 'https://trustissues.tanninh.id.vn',
+    repo: 'dung-tin-san', date: '2026-12-06', genre: ['Nhảy màn', 'Troll'],
+    view: '2D',
+    desc: '10 màn nhảy toàn bẫy ẩn: sàn sụp, gai trồi, cửa bỏ chạy, phím bị đảo. Đừng tin thứ gì cả. Chết là chơi lại ngay.',
+    controls: '← → di chuyển · Space nhảy · điện thoại có nút trên màn hình'
+  },
+  {
+    id: 'muop', name: 'Mướp — Nuôi Mèo Ảo', url: 'https://muop.tanninh.id.vn',
+    repo: 'muop', date: '2026-12-03', genre: ['Nuôi thú', 'Thư giãn'],
+    view: '2D',
+    desc: 'Nhặt một chú mèo mướp về nuôi ở góc ban công. Mèo sống theo giờ thật và lớn lên thành dạng khác nhau tuỳ cách bạn chăm.',
+    controls: 'Chạm / bấm: cho ăn, tắm, dọn cát, vuốt ve, chơi mini-game'
+  },
+  {
+    id: 'vucsau', name: 'Vực Sâu', url: 'https://vucsau.tanninh.id.vn',
+    repo: 'vuc-sau', date: '2026-12-01', genre: ['Khám phá', '3D'],
+    view: '3D',
+    desc: 'Lái tàu ngầm nhỏ xuống đáy biển tối, chỉ có ngọn đèn pha. Tìm 5 hộp đen trong 5 xác tàu trước khi cạn dưỡng khí.',
+    controls: 'WASD lái · Space/Shift nổi/lặn · F đèn · Q sonar · E thu hộp đen'
+  },
+  {
+    id: 'sinhton', name: 'Đảo Sinh Tồn', url: 'https://sinhton.tanninh.id.vn',
+    repo: 'dao-sinh-ton', date: '2026-11-26', genre: ['Bắn súng', 'Sinh tồn', '3D'],
+    view: '3D',
+    desc: 'Nhảy dù xuống đảo cùng 24 đối thủ máy, nhặt súng trong nhà hoang, chạy trước vòng bo và làm người cuối cùng còn đứng.',
+    controls: 'Chuột nhìn/bắn · WASD đi · Shift chạy · E nhặt · R nạp đạn'
+  },
+  {
+    id: 'gta', name: 'Sài Gòn Truy Nã', url: 'https://gta.tanninh.id.vn',
+    repo: 'saigon-truy-na', date: '2026-11-26', genre: ['Thế giới mở', 'Lái xe'],
+    view: '2D',
+    desc: 'Thả mình giữa Quận 1: nhảy lên bất kỳ xe máy hay ô tô nào, chạy phi vụ kiếm tiền và luồn hẻm cắt đuôi cảnh sát.',
+    controls: 'WASD đi/lái · F lên xuống xe · Space thắng tay · H còi'
+  },
+  {
+    id: 'ninja', name: 'Ninja Làng Mây', url: 'https://ninja.tanninh.id.vn',
+    repo: 'nokia-ninja-game', date: '2026-11-26', genre: ['Hành động', 'Nhập vai', 'Retro'],
+    view: '2D',
+    desc: 'Ninja nhỏ rời Làng Mây, chém quái qua ba vùng đất, lên cấp, ném phi tiêu và hạ Hổ Vương — đúng chất game Java thời Nokia.',
+    controls: '← → đi · ↑ nhảy · Space chém · C phi tiêu · hoặc phím số 4/6/2/5'
+  }
+];
