@@ -40,7 +40,7 @@
     var isNew = g.date === newest;
     return '<article class="card">' +
       '<a class="thumb" href="' + g.url + '" target="_blank" rel="noopener" aria-label="Chơi ' + esc(g.name) + '">' +
-        '<img src="img/' + g.id + '.webp?v=2612072031" alt="Màn hình ' + esc(g.name) + '" loading="lazy" width="800" height="450">' +
+        '<img src="img/' + g.id + '.webp?v=2612072046" alt="Màn hình ' + esc(g.name) + '" loading="lazy" width="800" height="450">' +
         '<span class="play">▶ Chơi ngay</span>' +
         (isNew ? '<span class="badge new">Mới</span>' : '') +
         '<span class="badge view">' + g.view + '</span>' +
@@ -52,7 +52,6 @@
         '<p class="ctl"><span>Điều khiển</span>' + esc(g.controls) + '</p>' +
         '<div class="row">' +
           '<a class="btn" href="' + g.url + '" target="_blank" rel="noopener">Chơi</a>' +
-          '<a class="link" href="https://github.com/leesanhoon/' + g.repo + '" target="_blank" rel="noopener">Mã nguồn</a>' +
           '<time datetime="' + g.date + '">' + fmtDate(g.date) + '</time>' +
         '</div>' +
       '</div>' +
