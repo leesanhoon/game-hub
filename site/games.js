@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'drawhome', name: 'Vẽ Đường Về Nhà', url: 'https://drawhome.tanninh.id.vn',
+    repo: 'draw-home', date: '2026-12-09', genre: ['Giải đố', 'Thư giãn'],
+    view: '2D',
+    desc: 'Vẽ đường cho từng người về ngôi nhà cùng màu, rồi tất cả cùng đi. Đừng để ai đụng nhau, đụng xe hay bị chó đuổi. 15 màn khó dần.',
+    controls: 'Kéo ngón tay / chuột từ nhân vật về nhà · ↺ vẽ lại · ? gợi ý'
+  },
+  {
     id: 'chemtraicay', name: 'Chém Trái Cây', url: 'https://chemtraicay.tanninh.id.vn',
     repo: 'air-slice', date: '2026-12-07', genre: ['Hành động', 'Camera'],
     camera: true, view: '2D',

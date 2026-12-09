@@ -40,7 +40,7 @@
     var isNew = g.date === newest;
     return '<article class="card">' +
       '<a class="thumb" href="' + g.url + '" target="_blank" rel="noopener" aria-label="Chơi ' + esc(g.name) + '">' +
-        '<img src="img/' + g.id + '.webp?v=2612072046" alt="Màn hình ' + esc(g.name) + '" loading="lazy" width="800" height="450">' +
+        '<img src="img/' + g.id + '.webp?v=2612090903" alt="Màn hình ' + esc(g.name) + '" loading="lazy" width="800" height="450">' +
         '<span class="play">▶ Chơi ngay</span>' +
         (isNew ? '<span class="badge new">Mới</span>' : '') +
         '<span class="badge view">' + g.view + '</span>' +
