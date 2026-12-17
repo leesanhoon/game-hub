@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'baucua', name: 'Bầu Cua Lab', url: 'https://baucua.tanninh.id.vn',
+    repo: 'bau-cua', date: '2026-12-17', genre: ['Thư giãn', '3D'],
+    view: '3D',
+    desc: 'Lắc bát bầu cua 3D, đặt cược bằng điểm ảo. Khung bên phải nhìn xuyên bát: máy chạy thử 40 tương lai của xúc xắc và chốt ba mặt ngửa trước khi bạn mở bát.',
+    controls: 'Giữ nút Lắc bát (hoặc Space), thả tay để úp · bấm ô con vật để cược · Mở bát (O)'
+  },
+  {
     id: 'drawhome', name: 'Vẽ Đường Về Nhà', url: 'https://drawhome.tanninh.id.vn',
     repo: 'draw-home', date: '2026-12-09', genre: ['Giải đố', 'Thư giãn'],
     view: '2D',
