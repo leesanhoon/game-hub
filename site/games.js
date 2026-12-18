@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'bongchuyen', name: 'Bóng Chuyền 3D', url: 'https://bongchuyen.tanninh.id.vn',
+    repo: 'bong-chuyen', date: '2026-12-18', genre: ['Thể thao', '3D'],
+    view: '3D',
+    desc: 'Bóng chuyền trong nhà 6 đấu 6 với đội máy, cầu thủ chibi. Chạy vào vòng tròn đỡ bóng, đồng đội chuyền hai, bạn bật nhảy đập hoặc nhảy chắn. Ba độ khó, trận 1 set hoặc 3 set. Chơi trên máy tính.',
+    controls: 'Mũi tên/WASD chạy · Space đỡ, đập, chắn, phát · J bỏ nhỏ'
+  },
+  {
     id: 'poker', name: 'Đánh Bài Cùng Bạn', url: 'https://poker.tanninh.id.vn',
     repo: 'poker', date: '2026-12-18', genre: ['Bài', 'Nhiều người', '3D'],
     view: '3D',
