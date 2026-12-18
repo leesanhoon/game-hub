@@ -2,9 +2,9 @@
 window.GAMES = [
   {
     id: 'bongchuyen', name: 'Bóng Chuyền 3D', url: 'https://bongchuyen.tanninh.id.vn',
-    repo: 'bong-chuyen', date: '2026-12-18', genre: ['Thể thao', '3D'],
+    repo: 'bong-chuyen', date: '2026-12-18', genre: ['Thể thao', 'Nhiều người', '3D'],
     view: '3D',
-    desc: 'Bóng chuyền trong nhà 4 đấu 4 với đội máy, cầu thủ chibi. Chạy vào vòng tròn đỡ bóng, đồng đội chuyền hai, bạn bật nhảy đập hoặc nhảy chắn. Ba độ khó, trận 1 set hoặc 3 set. Chơi trên máy tính.',
+    desc: 'Bóng chuyền trong nhà chơi cùng bạn bè: tạo phòng, gửi link, mỗi người điều khiển một cầu thủ chibi. Từ 1 đấu 1 tới 4 đấu 4, ô trống do máy chơi; đấu nhau hoặc cả nhóm chung đội đấu máy. Chơi trên máy tính.',
     controls: 'WASD chạy · chuột trái đỡ, đập, chắn, phát · rê chuột chọn chỗ đập · chuột phải bỏ nhỏ'
   },
   {
