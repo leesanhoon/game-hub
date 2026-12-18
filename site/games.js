@@ -65,10 +65,10 @@ window.GAMES = [
   },
   {
     id: 'sinhton', name: 'Đảo Sinh Tồn', url: 'https://sinhton.tanninh.id.vn',
-    repo: 'dao-sinh-ton', date: '2026-11-26', genre: ['Bắn súng', 'Sinh tồn', '3D'],
+    repo: 'dao-sinh-ton', date: '2026-11-26', genre: ['Bắn súng', 'Sinh tồn', '3D', 'Lái xe'],
     view: '3D',
-    desc: 'Nhảy dù xuống đảo cùng 24 đối thủ máy, nhặt súng trong nhà hoang, chạy trước vòng bo và làm người cuối cùng còn đứng.',
-    controls: 'Chuột nhìn/bắn · WASD đi · Shift chạy · E nhặt · R nạp đạn'
+    desc: 'Nhảy dù xuống rừng thông phủ tuyết cùng 35 đối thủ máy, bắn tỉa qua ống ngắm, lái xe jeep chạy bo và làm người cuối cùng còn đứng.',
+    controls: 'Chuột nhìn/bắn · WASD đi · E nhặt/lên xe · V đổi góc nhìn · Z zoom ống ngắm'
   },
   {
     id: 'gta', name: 'Sài Gòn Truy Nã', url: 'https://gta.tanninh.id.vn',
