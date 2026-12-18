@@ -1,11 +1,11 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
-    id: 'poker', name: 'Poker & Xì Tố', url: 'https://poker.tanninh.id.vn',
+    id: 'poker', name: 'Đánh Bài Cùng Bạn', url: 'https://poker.tanninh.id.vn',
     repo: 'poker', date: '2026-12-18', genre: ['Bài', 'Nhiều người', '3D'],
     view: '3D',
-    desc: 'Tạo phòng, gửi link hoặc mã 6 ký tự cho bạn bè vào cùng bàn. Chủ phòng chọn Poker hoặc Xì tố (32 hoặc 52 lá), số tiền ảo mỗi người như nhau, góc nhìn 2D hoặc 3D. Thiếu người thì thêm máy chơi cùng.',
-    controls: 'Bỏ bài / Theo / Tố bằng nút · máy tính: F, C/Space, R'
+    desc: 'Poker, Xì tố, Tiến lên, Xì dách. Tạo phòng, gửi link hoặc mã 6 ký tự cho bạn bè vào cùng bàn. Chủ phòng chọn Poker, Xì tố (32 hoặc 52 lá), Tiến lên (miền Nam hoặc Bắc) hay Xì dách (nhà cái xoay vòng); số tiền ảo mỗi người như nhau, góc nhìn 2D hoặc 3D. Thiếu người thì thêm máy chơi cùng.',
+    controls: 'Bấm nút trên bàn · Tiến lên: chạm lá để chọn, Gợi ý, Đánh'
   },
   {
     id: 'duasep', name: 'Đưa Sếp Đi Họp', url: 'https://thuongtet.tanninh.id.vn',
