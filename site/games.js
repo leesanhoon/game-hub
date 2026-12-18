@@ -11,7 +11,7 @@ window.GAMES = [
     id: 'poker', name: 'Đánh Bài Cùng Bạn', url: 'https://poker.tanninh.id.vn',
     repo: 'poker', date: '2026-12-18', genre: ['Bài', 'Nhiều người', '3D'],
     view: '3D',
-    desc: 'Poker, Xì tố, Tiến lên, Xì dách. Tạo phòng, gửi link hoặc mã 6 ký tự cho bạn bè vào cùng bàn. Chủ phòng chọn Poker, Xì tố (32 hoặc 52 lá), Tiến lên (miền Nam hoặc Bắc) hay Xì dách (nhà cái xoay vòng); số tiền ảo mỗi người như nhau, góc nhìn 2D hoặc 3D. Thiếu người thì thêm máy chơi cùng.',
+    desc: 'Poker, Xì tố, Tiến lên, Xì dách, Phỏm, Cát tê, Câu cá. Tạo phòng công khai hoặc riêng tư, gửi link hoặc mã 6 ký tự cho bạn bè vào cùng bàn, hay chọn phòng trong Danh sách phòng. Số tiền ảo mỗi người như nhau, góc nhìn 2D hoặc 3D. Thiếu người thì thêm máy chơi cùng.',
     controls: 'Bấm nút trên bàn · Tiến lên: chạm lá để chọn, Gợi ý, Đánh'
   },
   {
