@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'duasep', name: 'Đưa Sếp Đi Họp', url: 'https://duasep.tanninh.id.vn',
+    repo: 'dua-sep', date: '2026-12-18', genre: ['Lái xe', 'Hành động'],
+    view: '2D',
+    desc: 'Chạy xe máy chở sếp đi họp. Vừa né xe, vừa ôm cua, vừa giữ sếp ngồi yên. Hai map siêu khó: Đèo Địa Ngục và Giải Cứu Thưởng Tết (nhớ đường qua 7 ngã ba trong 90 giây).',
+    controls: '← → lái · ↓ / Space phanh · điện thoại có nút trên màn hình'
+  },
+  {
     id: 'baucua', name: 'Bầu Cua Lab', url: 'https://baucua.tanninh.id.vn',
     repo: 'bau-cua', date: '2026-12-17', genre: ['Thư giãn', 'Camera'],
     camera: true, view: '2D',
