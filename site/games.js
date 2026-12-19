@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'pickleball', name: 'Pickleball 3D', url: 'https://pickleball.tanninh.id.vn',
+    repo: 'pickleball', date: '2026-12-19', genre: ['Thể thao', 'Đấu máy', '3D'],
+    view: '3D',
+    desc: 'Đánh đơn pickleball 1-1 với máy theo luật thật: giao bóng chéo sân, luật 2 lần nảy, vùng bếp cấm vô-lê. Bỏ nhỏ vào bếp, đập khi bóng bổng, lốp khi đối thủ lên lưới. 4 nhân vật chibi, máy 3 mức. Chơi trên máy tính.',
+    controls: 'Chuột trái đánh/đập · chuột phải bỏ nhỏ · Space lốp · rê chuột chọn chỗ bóng rơi · WASD chạy'
+  },
+  {
     id: 'bongchuyen', name: 'Bóng Chuyền 3D', url: 'https://bongchuyen.tanninh.id.vn',
     repo: 'bong-chuyen', date: '2026-12-18', genre: ['Thể thao', 'Nhiều người', '3D'],
     view: '3D',
