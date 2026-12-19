@@ -4,7 +4,7 @@ window.GAMES = [
     id: 'pickleball', name: 'Pickleball 3D', url: 'https://pickleball.tanninh.id.vn',
     repo: 'pickleball', date: '2026-12-19', genre: ['Thể thao', 'Đấu máy', '3D'],
     view: '3D',
-    desc: 'Đánh đơn pickleball 1-1 với máy theo luật thật: giao bóng chéo sân, luật 2 lần nảy, vùng bếp cấm vô-lê. Bỏ nhỏ vào bếp, đập khi bóng bổng, lốp khi đối thủ lên lưới. 4 nhân vật chibi, máy 3 mức. Chơi trên máy tính.',
+    desc: 'Đánh đơn pickleball 1-1 với máy theo luật thật: giao bóng chéo sân, luật 2 lần nảy, vùng bếp cấm vô-lê. Bỏ nhỏ vào bếp, đập khi bóng bổng, lốp khi đối thủ lên lưới. 4 nhân vật chibi 3D có động tác, máy 3 mức. Chơi trên máy tính.',
     controls: 'Chuột trái đánh/đập · chuột phải bỏ nhỏ · Space lốp · rê chuột chọn chỗ bóng rơi · WASD chạy'
   },
   {
