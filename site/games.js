@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'bualoban', name: 'Bùa Lỗ Ban', url: 'https://bualoban.tanninh.id.vn',
+    repo: 'bua-lo-ban', date: '2026-12-19', genre: ['Kinh dị', 'Giải đố', 'Cốt truyện'],
+    view: '2D',
+    desc: 'Đêm rằm tháng Bảy năm 1998, Minh về ngôi nhà rường của bà nội ở quê. Đàn ông trong họ đều chết năm 33 tuổi, và người thợ cả dựng nhà năm xưa đã yểm bảy lá bùa Lỗ Ban. Kinh dị rùng rợn từ từ, có cốt truyện; hiện có Chương 1.',
+    controls: 'Chuột để đi và xem đồ · giữ Space để thấy chỗ xem được · E xem vật gần nhất · Esc menu'
+  },
+  {
     id: 'pickleball', name: 'Pickleball 3D', url: 'https://pickleball.tanninh.id.vn',
     repo: 'pickleball', date: '2026-12-19', genre: ['Thể thao', 'Đấu máy', '3D'],
     view: '3D',
