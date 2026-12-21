@@ -5,7 +5,7 @@ window.GAMES = [
     repo: 'dem-giang-sinh', date: '2026-12-21', genre: ['Kinh dị', 'Lén lút', 'Phiêu lưu', '3D'],
     view: '3D', camera: 'Nhìn ngang',
     desc: 'Nửa đêm Noel, búp bê vải Bông bị bỏ quên trong căn nhà khổng lồ. Lẻn qua chú lính Kẹp Hạt Dẻ đang tuần tra: nấp dưới gầm bàn, đẩy hộp làm bậc, chờ đèn cây thông tắt mới đi, rồi trèo về đỉnh cây trước khi trời sáng. Rùng rợn nhẹ, chương 1 khoảng 10 phút. Chơi trên máy tính.',
-    controls: 'A/D đi · W/S vào sâu, ra ngoài · Shift chạy · Space nhảy, bám mép · C cúi, nấp · giữ E đẩy kéo'
+    controls: 'A/D đi · Shift chạy · Space nhảy, bám mép · C cúi, nấp · giữ E đẩy kéo'
   },
   {
     id: 'bualoban', name: 'Bùa Lỗ Ban', url: 'https://bualoban.tanninh.id.vn',
