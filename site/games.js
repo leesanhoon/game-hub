@@ -4,7 +4,7 @@ window.GAMES = [
     id: 'bualoban', name: 'Bùa Lỗ Ban', url: 'https://bualoban.tanninh.id.vn',
     repo: 'bua-lo-ban', date: '2026-12-19', genre: ['Kinh dị', 'Giải đố', 'Cốt truyện'],
     view: '2D',
-    desc: 'Đêm rằm tháng Bảy năm 1998, Minh về ngôi nhà rường của bà nội ở quê. Đàn ông trong họ đều chết năm 33 tuổi, và người thợ cả dựng nhà năm xưa đã yểm bảy lá bùa Lỗ Ban. Kinh dị rùng rợn từ từ, có cốt truyện; hiện có Chương 1.',
+    desc: 'Đêm rằm tháng Bảy năm 1998, Minh về ngôi nhà rường của bà nội ở quê. Đàn ông trong họ đều chết năm 33 tuổi, và người thợ cả dựng nhà năm xưa đã yểm bảy lá bùa Lỗ Ban. Kinh dị rùng rợn từ từ, có cốt truyện; trọn bộ 7 chương, 3 kết thúc (60–90 phút).',
     controls: 'Chuột để đi và xem đồ · giữ Space để thấy chỗ xem được · E xem vật gần nhất · Esc menu'
   },
   {
