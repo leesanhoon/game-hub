@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'bualoban2', name: 'Bùa Lỗ Ban 2: Thợ Cả', url: 'https://bualoban2.tanninh.id.vn',
+    repo: 'bua-lo-ban-2', date: '2026-12-22', genre: ['Kinh dị', 'Giải đố', 'Cốt truyện'],
+    view: '2D',
+    desc: 'Năm 1946, thầy Sáu dựng xong ngôi nhà rường mà không được trả bốn mươi đồng tiền công. Bạn vào vai chính người thợ cả đã đặt bảy lá bùa, và hiểu vì sao. Tiền truyện của Bùa Lỗ Ban, buồn nhiều hơn sợ; 6 chương, 3 kết thúc.',
+    controls: 'Chuột để đi và xem đồ · giữ Space để thấy chỗ xem được · E xem vật gần nhất · Esc menu'
+  },
+  {
     id: 'giangsinh', name: 'Đêm Giáng Sinh', url: 'https://giangsinh.tanninh.id.vn',
     repo: 'dem-giang-sinh', date: '2026-12-21', genre: ['Kinh dị', 'Lén lút', 'Phiêu lưu', '3D'],
     view: '3D', camera: 'Nhìn ngang',
