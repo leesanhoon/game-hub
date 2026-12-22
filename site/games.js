@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'langkhonggio', name: 'Làng Không Giỗ', url: 'https://langkhonggio.tanninh.id.vn',
+    repo: 'langkhonggio', date: '2026-12-23', genre: ['Kinh dị', 'Giải đố', 'Cốt truyện', '3D'],
+    view: '3D', download: true,
+    desc: 'Năm 1996, Diệp về một làng ven sông tìm chị gái. Cả làng không nhà nào có bàn thờ, đêm nào cũng có người về gõ cửa. Tìm đúng tên, đúng món, đúng lời sau cùng để làm giỗ cho họ. 6 phần, 4 kết thúc. Tải về máy Windows, file nén khoảng 500 MB, cần card đồ họa rời.',
+    controls: 'W A S D đi · chuột nhìn · E xem, nhặt · Shift chạy · Ctrl đi ngồi · F đèn · Tab túi đồ · Esc menu'
+  },
+  {
     id: 'bualoban2', name: 'Bùa Lỗ Ban 2: Thợ Cả', url: 'https://bualoban2.tanninh.id.vn',
     repo: 'bua-lo-ban-2', date: '2026-12-22', genre: ['Kinh dị', 'Giải đố', 'Cốt truyện'],
     view: '2D',
