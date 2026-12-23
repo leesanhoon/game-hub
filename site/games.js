@@ -1,6 +1,13 @@
 // Danh sách game. Thêm game mới: thêm một mục vào đầu mảng + ảnh img/<id>.webp (800x450).
 window.GAMES = [
   {
+    id: 'tramgacungthu', name: 'Trạm Gác Ung Thư', url: 'https://tramgacungthu.tanninh.id.vn',
+    repo: 'tram-gac-ung-thu', date: '2026-12-23', genre: ['Cốt truyện', 'Thủ thành', 'Giải đố'],
+    view: '2D',
+    desc: 'An là lính gác mới ở trạm Vòm Họng trong cơ thể một tài xế đường dài. Ban ngày nghe chuyện, chọn lời nhắn và giải đố, ban đêm xếp lính giữ vách. 10 chương, 60 ngày, 4 kết thúc. Game hư cấu, không thay thế khám bác sĩ.',
+    controls: 'Chuột hoặc chạm để đặt lính · 1-6 chọn thẻ · Q xịt nước muối · X thu hồi · F tốc độ · Space tạm dừng'
+  },
+  {
     id: 'cuocxedem', name: 'Cuốc Xe Đêm', url: 'https://cuocxedem.tanninh.id.vn',
     repo: 'cuoc-xe-dem', date: '2026-12-23', genre: ['Kinh dị', '3D'],
     view: '3D',
