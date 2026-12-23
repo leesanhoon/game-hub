@@ -4,7 +4,7 @@ window.GAMES = [
     id: 'danhco', name: 'Đánh Cờ 3D', url: 'https://danhco.tanninh.id.vn',
     repo: 'danh-co', date: '2026-12-23', genre: ['Cờ', '3D', 'Nhiều người'],
     view: '3D',
-    desc: 'Cờ tướng trên chiến trường: lính, voi, xe, pháo tự ra trận và đánh nhau khi ăn quân. Đánh với máy nhiều mức, hai người chung máy, hoặc mời bạn qua link. Có bàn phẳng và nút tắt cảnh đánh cho ai muốn tập trung.',
+    desc: 'Hai loại cờ: cờ tướng trên chiến trường và cờ vua trong đại sảnh phù thuỷ. Quân cờ tự bước đi và đánh nhau khi ăn quân. Đánh với máy nhiều mức, hai người chung máy, hoặc mời bạn qua link. Có bàn phẳng và nút tắt cảnh đánh cho ai muốn tập trung.',
     controls: 'Chạm quân rồi chạm chấm xanh để đi · kéo để xoay · cuộn hoặc chụm hai ngón để phóng to · Esc menu'
   },
   {
