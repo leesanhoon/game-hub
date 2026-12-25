@@ -18,7 +18,7 @@ window.GAMES = [
     id: 'cuocxedem', name: 'Cuốc Xe Đêm', url: 'https://cuocxedem.tanninh.id.vn',
     repo: 'cuoc-xe-dem', date: '2026-12-23', genre: ['Kinh dị', '3D'],
     view: '3D',
-    desc: 'Chạy xe ôm ca khuya qua 30 đêm, có cốt truyện và 5 kết thúc. Có vài vị khách không phải người: nhìn bóng, nhìn chân, hỏi hai câu rồi quyết định chở hay bỏ chạy. Lỡ chở nhầm thì phải nhớ nội quy tài xế đêm. Game tự lưu sau mỗi đêm.',
+    desc: 'Chạy xe ôm ca khuya qua 30 đêm, có cốt truyện và 5 kết thúc. Có vài vị khách không phải người: nhìn bóng, nhìn chân, hỏi hai câu rồi quyết định chở hay bỏ chạy. Lỡ chở nhầm thì phải nhớ nội quy tài xế đêm. Thêm chế độ Đường lặp: một con phố lặp lại, tìm điều lạ trong 24 điều để thoát. Game tự lưu sau mỗi đêm.',
     controls: 'W S ga, phanh · A D lách · giữ Q nhìn gương · chuột soi khách · 1 2 3 hỏi · E chở · X bỏ chạy'
   },
   {
